@@ -69,7 +69,7 @@ Coleção de trabalhos acadêmicos desenvolvidos em C durante a graduação.
 - Linguagem Go
 - Inteligência artificial
 - Desenvolvimento de software
-- Redes e sistemas distribuídos
+
 
 ---
 
