@@ -30,9 +30,9 @@ Tenho interesse em desenvolvimento de software, inteligência artificial e pesqu
 
 **Efeitos da Formalização em Lógica de Primeira Ordem na Resolução de Problemas Lógicos em Linguagem Natural por Modelos de Linguagem**
 
-Coautoria de pesquisa sobre o uso de formalização lógica e modelos de linguagem na resolução de problemas.
+Artigo publicado na II ERAMIA-RS 2026, sobre formalização lógica e resolução de problemas por modelos de linguagem.
 
-[**Ler artigo →**](LINK_DO_ARTIGO)
+[**Ler artigo na SBC →**](https://sol.sbc.org.br/index.php/eramiars/article/view/47456)
 
 ## Projetos em destaque
 
