@@ -1,13 +1,12 @@
-
-<div align="center">
+ <div align="center">
 
 # João Pedro de Brito Canabarro
 
-### Estudante de Ciência da Computação | UFSM
+**Computer Science Student at UFSM**
 
-Desenvolvimento de software, algoritmos e exploração de novas tecnologias.
+Desenvolvimento de software, algoritmos e inteligência artificial.
 
-[LinkedIn](https://www.linkedin.com/in/joaopedrocanabarro/) • [GitHub](https://github.com/joaopedrocanabarro20)
+[GitHub](https://github.com/joaopedrocanabarro20) · [UFSM](https://www.ufsm.br/)
 
 </div>
 
@@ -15,66 +14,43 @@ Desenvolvimento de software, algoritmos e exploração de novas tecnologias.
 
 ## Sobre mim
 
-Sou estudante de Ciência da Computação na Universidade Federal de Santa Maria (UFSM).
+Estudante de Ciência da Computação na Universidade Federal de Santa Maria (UFSM).
 
-Tenho interesse em desenvolvimento de software, estruturas de dados, algoritmos e inteligência artificial.
-
-Utilizo este espaço para compartilhar projetos acadêmicos, experimentos e conhecimentos adquiridos ao longo da graduação.
+Tenho interesse em desenvolvimento de software, inteligência artificial e pesquisa em computação. Utilizo este espaço para compartilhar projetos acadêmicos e experimentos desenvolvidos durante minha graduação.
 
 ## Tecnologias e ferramentas
 
-**Linguagens**
+<div align="center">
 
-- C
-- C++
-- Python
-- Go (em aprendizado)
+<img src="https://skillicons.dev/icons?i=c,cpp,python,go,git,github,linux,vscode" alt="C, C++, Python, Go, Git, GitHub, Linux e VS Code"/>
 
-**Ferramentas e bibliotecas**
+</div>
 
-- Git e GitHub
-- Linux
-- VS Code
-- GCC, GDB e Make
-- Allegro 5
-- Tkinter
+## Publicação científica
+
+**Efeitos da Formalização em Lógica de Primeira Ordem na Resolução de Problemas Lógicos em Linguagem Natural por Modelos de Linguagem**
+
+Coautoria de pesquisa sobre o uso de formalização lógica e modelos de linguagem na resolução de problemas.
+
+[**Ler artigo →**](LINK_DO_ARTIGO)
 
 ## Projetos em destaque
 
-### Jogo Nonogram
-Jogo de lógica desenvolvido em C utilizando Allegro 5, com diferentes modos de jogo e interface gráfica.
-
-[Ver repositório](https://github.com/joaopedrocanabarro20/LAB1)
-
-### Jogo de Damas 2D
-Implementação de um jogo de damas em C++, com interface gráfica e diferentes tamanhos de tabuleiro.
-
-[Ver repositório](https://github.com/joaopedrocanabarro20/Jogo-de-Damas)
-
-### Calculadora em Python
-Calculadora com interface gráfica desenvolvida utilizando Python e Tkinter.
-
-[Ver repositório](https://github.com/joaopedrocanabarro20/Calculator-PY)
-
-### Laboratório de Programação 2
-Coleção de trabalhos acadêmicos desenvolvidos em C durante a graduação.
-
-[Ver repositório](https://github.com/joaopedrocanabarro20/LAB2)
-
----
+- [**Jogo Nonogram**](https://github.com/joaopedrocanabarro20/LAB1) — Jogo de lógica desenvolvido em C com Allegro 5.
+- [**Jogo de Damas**](https://github.com/joaopedrocanabarro20/Jogo-de-Damas) — Implementação de jogo de damas em C++.
+- [**Calculator-PY**](https://github.com/joaopedrocanabarro20/Calculator-PY) — Calculadora com interface gráfica em Python.
+- [**LAB2**](https://github.com/joaopedrocanabarro20/LAB2) — Trabalhos acadêmicos envolvendo estruturas de dados e programação em C.
 
 ## Atualmente estudando
 
-- Estruturas de dados e algoritmos
-- Linguagem Go
-- Inteligência artificial
-- Desenvolvimento de software
-
+- Go (Golang)
+- Inteligência Artificial e Machine Learning
+- Algoritmos e estruturas de dados
 
 ---
 
 <div align="center">
 
-Sempre aprendendo e desenvolvendo novos projetos.
+*Always learning, building and exploring.*
 
 </div>
